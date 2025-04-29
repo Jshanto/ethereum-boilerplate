@@ -1,5 +1,7 @@
 import { CheckCircleIcon, SettingsIcon } from '@chakra-ui/icons';
 import { Heading, VStack, List, ListIcon, ListItem } from '@chakra-ui/react';
+import WalletBalance from 'components/WalletBalance';
+
 
 const Home = () => {
   return (
@@ -7,6 +9,10 @@ const Home = () => {
       <Heading size="md" marginBottom={6}>
         Ethereum Boilerplate
       </Heading>
+      
+      {/* ✅ Wallet ETH Balance */}
+      <WalletBalance />
+      
       <List spacing={3}>
         <ListItem>
           <ListIcon as={CheckCircleIcon} color="green.500" />
